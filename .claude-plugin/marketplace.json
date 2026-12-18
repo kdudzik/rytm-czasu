@@ -1,0 +1,15 @@
+{
+  "name": "rytm-czasu",
+  "description": "Rytm czasu: planowanie, w którym dzień wynika z kierunku.",
+  "owner": {
+    "name": "Krzysztof Dudzik-Górnicki",
+    "url": "https://github.com/kdudzik"
+  },
+  "plugins": [
+    {
+      "name": "rytm-czasu",
+      "source": "./plugins/rytm-czasu",
+      "description": "Pięć połączonych warstw planowania: kierunek, rok, 12 tygodni, tydzień i dzień, z pamięcią w zwykłych plikach."
+    }
+  ]
+}

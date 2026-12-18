@@ -1,0 +1,11 @@
+{
+  "name": "rytm-czasu",
+  "displayName": "Rytm czasu",
+  "version": "0.1.0",
+  "description": "Pięć połączonych warstw planowania: kierunek, rok, 12 tygodni, tydzień i dzień, z pamięcią w zwykłych plikach.",
+  "author": {
+    "name": "Krzysztof Dudzik-Górnicki",
+    "url": "https://github.com/kdudzik"
+  },
+  "license": "MIT"
+}
